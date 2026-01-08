@@ -1,0 +1,153 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "MyAlex.ai Documentation",
+  "logo": {
+    "dark": "/logo/dark.svg",
+    "light": "/logo/light.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#8B5CF6",
+    "light": "#A78BFA",
+    "dark": "#7C3AED",
+    "anchors": {
+      "from": "#8B5CF6",
+      "to": "#3B82F6"
+    }
+  },
+  "topbarLinks": [
+    {
+      "name": "Dashboard",
+      "url": "https://app.myalex.ai/dashboard"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Get Started",
+    "url": "https://app.myalex.ai/sign-up"
+  },
+  "tabs": [
+    {
+      "name": "Documentation",
+      "url": "docs"
+    },
+    {
+      "name": "API Reference",
+      "url": "api-reference"
+    }
+  ],
+  "anchors": [
+    {
+      "name": "Community",
+      "icon": "discord",
+      "url": "https://discord.gg/myalexai"
+    },
+    {
+      "name": "Blog",
+      "icon": "newspaper",
+      "url": "https://blog.myalex.ai"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": [
+        "docs/introduction",
+        "docs/quickstart",
+        "docs/key-concepts",
+        "docs/onboarding-guide"
+      ]
+    },
+    {
+      "group": "Dashboard",
+      "pages": [
+        "docs/dashboard/overview",
+        "docs/dashboard/kpis",
+        "docs/dashboard/activity-feed"
+      ]
+    },
+    {
+      "group": "AI Agents",
+      "pages": [
+        "docs/agents/overview",
+        "docs/agents/voice-agents",
+        "docs/agents/conversation-agents",
+        "docs/agents/configuration",
+        "docs/agents/tools",
+        "docs/agents/best-practices"
+      ]
+    },
+    {
+      "group": "Campaigns",
+      "pages": [
+        "docs/campaigns/overview",
+        "docs/campaigns/voice-campaigns",
+        "docs/campaigns/sms-campaigns",
+        "docs/campaigns/linkedin-automation",
+        "docs/campaigns/analytics"
+      ]
+    },
+    {
+      "group": "CRM",
+      "pages": [
+        "docs/crm/overview",
+        "docs/crm/contacts",
+        "docs/crm/companies",
+        "docs/crm/opportunities",
+        "docs/crm/pipelines",
+        "docs/crm/tasks"
+      ]
+    },
+    {
+      "group": "Communication",
+      "pages": [
+        "docs/communication/overview",
+        "docs/communication/phone-numbers",
+        "docs/communication/sms-compliance",
+        "docs/communication/email-integration",
+        "docs/communication/calendar-sync"
+      ]
+    },
+    {
+      "group": "Knowledge Base",
+      "pages": [
+        "docs/knowledge-base/overview",
+        "docs/knowledge-base/adding-documents",
+        "docs/knowledge-base/managing-knowledge",
+        "docs/knowledge-base/rag-integration"
+      ]
+    },
+    {
+      "group": "Billing & Admin",
+      "pages": [
+        "docs/billing/plans",
+        "docs/billing/usage",
+        "docs/billing/subscription-management",
+        "docs/admin/settings",
+        "docs/admin/notifications"
+      ]
+    },
+    {
+      "group": "Integrations",
+      "pages": [
+        "docs/integrations/overview",
+        "docs/integrations/elevenlabs",
+        "docs/integrations/twilio",
+        "docs/integrations/google",
+        "docs/integrations/stripe"
+      ]
+    },
+    {
+      "group": "Support",
+      "pages": [
+        "docs/support/faq",
+        "docs/support/troubleshooting",
+        "docs/support/contact"
+      ]
+    }
+  ],
+  "footerSocials": {
+    "twitter": "https://twitter.com/myalexai",
+    "linkedin": "https://linkedin.com/company/myalexai",
+    "github": "https://github.com/myalexai"
+  }
+}
